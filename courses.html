@@ -1,0 +1,163 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Courses - Hot Beans</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0f0f0f;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+header h1 {
+    color: #c8a27a;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover {
+    color: #c8a27a;
+}
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #c8a27a;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #1f1f1f;
+    padding: 20px;
+    border-radius: 10px;
+    width: 260px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #c8a27a;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #1f1f1f;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hot Beans</h1>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="careers.html">Careers</a>
+        <a href="courses.html">Courses</a>
+        <a href="apply.html">Apply</a>&nbsp; &nbsp; 
+		<a href="jobs.html">Jobs </a>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+    </nav>
+</header>
+
+<section class="section">
+    <h2>Recommended Courses</h2>
+    <p>Boost your skills with these trusted learning platforms.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML & CSS</h3>
+            <p>Learn the basics of web development.</p>
+            <a href="https://www.w3schools.com" target="_blank" class="btn">Go to Course</a>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Master interactive web features.</p>
+            <a href="https://www.freecodecamp.org" target="_blank" class="btn">Go to Course</a>
+        </div>
+
+        <div class="card">
+            <h3>Full Web Development</h3>
+            <p>Become a complete web developer.</p>
+            <a href="https://www.codecademy.com" target="_blank" class="btn">Go to Course</a>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Design beautiful and user-friendly interfaces.</p>
+            <a href="https://www.coursera.org" target="_blank" class="btn">Go to Course</a>
+        </div>
+
+        <div class="card">
+            <h3>Back-End Development</h3>
+            <p>Learn servers, databases, and APIs.</p>
+            <a href="https://www.udemy.com" target="_blank" class="btn">Go to Course</a>
+        </div>
+
+        <div class="card">
+            <h3>Version Control (Git)</h3>
+            <p>Manage and track your code professionally.</p>
+            <a href="https://www.github.com" target="_blank" class="btn">Go to Course</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Hot Beans Web</p>
+</footer>
+<div class="accessibility-buttons">
+    <button onclick="scrollToTop()">↑ Top</button>
+    <button onclick="increaseText()">A+</button>
+    <button onclick="decreaseText()">A-</button>
+</div>
+</body>
+</html>

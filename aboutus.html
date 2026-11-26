@@ -1,0 +1,128 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>About Us - Hot Beans</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0f0f0f;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+header h1 {
+    color: #c8a27a;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover {
+    color: #c8a27a;
+}
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #c8a27a;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #1f1f1f;
+    padding: 20px;
+    border-radius: 10px;
+    width: 260px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #1f1f1f;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hot Beans</h1>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="careerpage.html">Careers</a>
+        <a href="courses.html">Courses</a>
+        <a href="apply.html">Apply</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>Who We Are</h2>
+    <p>Hot Beans Web is a modern web development company focused on training and developing the next generation of developers.</p>
+</section>
+
+<section class="section">
+    <h2>Our Mission</h2>
+    <p>We aim to provide hands-on experience, real-world skills, and career opportunities to aspiring web developers.</p>
+</section>
+
+<section class="section">
+    <h2>Why Choose Us?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Real Experience</h3>
+            <p>Work on real-world projects that prepare you for industry jobs.</p>
+        </div>
+        <div class="card">
+            <h3>Supportive Team</h3>
+            <p>Our team helps you grow and improve every step of the way.</p>
+        </div>
+        <div class="card">
+            <h3>Career Growth</h3>
+            <p>We guide you into professional developer roles.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Hot Beans Web</p>
+</footer>
+<div class="accessibility-buttons">
+    <button onclick="scrollToTop()">↑ Top</button>
+    <button onclick="increaseText()">A+</button>
+    <button onclick="decreaseText()">A-</button>
+</div>
+</body>
+</html>

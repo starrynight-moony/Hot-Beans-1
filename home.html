@@ -1,0 +1,174 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+</head>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0f0f0f;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+header h1 {
+    color: #c8a27a;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #c8a27a;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 600px;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: #c8a27a;
+    color: black;
+}
+
+.btn-secondary {
+    border: 1px solid #c8a27a;
+    color: #c8a27a;
+}
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #1f1f1f;
+    padding: 20px;
+    border-radius: 10px;
+    width: 260px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #1f1f1f;
+    color: #777;
+}
+</style>
+
+
+<body>
+
+<header>
+    <h1>Hot Beans</h1>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="careerpage.html">Careers</a>
+        <a href="courses.html">Courses</a>
+        <a href="apply.html">Apply&nbsp; 
+			<a href="jobs.html">Jobs</a>&nbsp;
+		<a href="Thanks..html">Thank You</a>
+	  </nav>
+</header>
+
+<section class="hero">
+    <h2>Start Your Web Development Journey</h2>
+    <p>Join Hot Beans and become a professional web developer with real-world experience and expert guidance.</p>
+
+    <div class="buttons">
+        <a href="careerpage.html" class="btn btn-primary">View Careers</a>
+        <a href="apply.html" class="btn btn-secondary">Apply Now</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>What We Offer</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Hands-On Projects</h3>
+            <p>Work on real websites and build a strong portfolio.</p>
+        </div>
+        <div class="card">
+            <h3>Expert Mentors</h3>
+            <p>Learn from industry professionals and improve quickly.</p>
+        </div>
+        <div class="card">
+            <h3>Career Support</h3>
+            <p>We help you land your first job in web development.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Join Us Today</h2>
+    <p>Ready to start your journey? Apply now and become part of the Hot Beans team.</p>
+</section>
+
+<footer>
+    <p>© 2026 Hot Beans Web</p>
+</footer>
+<div class="accessibility-buttons">
+    <button onclick="scrollToTop()">↑ Top</button>
+    <button onclick="increaseText()">A+</button>
+    <button onclick="decreaseText()">A-</button>
+</div>
+</body>
+</html>
